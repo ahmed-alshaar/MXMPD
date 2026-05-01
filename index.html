@@ -1,0 +1,417 @@
+<html lang="en">
+
+  <head>
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Effects</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      window.FontAwesomeConfig = {
+        autoReplaceSvg: 'nest',
+      };
+    </script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet">
+    <style>
+      body
+      {
+        font-family: 'Inter', sans-serif;
+        background-color: #1a1b23;
+        color: #ffffff;
+      }
+
+      ::-webkit-scrollbar
+      {
+        display: none;
+      }
+
+      .bg-brand-gradient
+      {
+        background: linear-gradient(135deg, #8B5CF6 0%, #3B82F6 100%);
+      }
+
+      .text-brand
+      {
+        color: #8B5CF6;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme:
+        {
+          extend:
+          {
+            colors:
+            {
+              dark:
+              {
+                DEFAULT: '#1a1b23',
+                surface: '#252631',
+                elevated: '#2d2e3b',
+                border: '#3a3b4a'
+              },
+              brand:
+              {
+                purple: '#8B5CF6',
+                blue: '#3B82F6',
+                green: '#10B981'
+              }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+
+  <body class="bg-dark">
+    <!-- Header with Back Button -->
+    <header id="header"
+      class="fixed top-0 left-0 right-0 bg-dark/95 backdrop-blur-md border-b border-dark-border z-50">
+      <div class="px-4 py-4 flex items-center justify-between"><button
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-dark-surface hover:bg-dark-elevated transition-colors"><i
+            class="fa-solid fa-arrow-left text-lg text-gray-300"></i></button>
+        <div class="flex items-center gap-3"><button
+            class="w-10 h-10 flex items-center justify-center rounded-full bg-dark-surface hover:bg-dark-elevated transition-colors"><i
+              class="fa-regular fa-bookmark text-lg text-gray-300"></i></button><button
+            class="w-10 h-10 flex items-center justify-center rounded-full bg-dark-surface hover:bg-dark-elevated transition-colors"><i
+              class="fa-solid fa-share-nodes text-lg text-gray-300"></i></button>
+        </div>
+      </div>
+    </header><!-- Hero Image -->
+    <section id="hero-image" class="pt-[72px]">
+      <div class="h-[280px] relative overflow-hidden"><img
+          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&amp;w=2000&amp;auto=format&amp;fit=crop"
+          alt="AI-Powered Effects" class="w-full h-full object-cover">
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-dark via-dark/60 to-transparent">
+        </div>
+      </div>
+    </section><!-- Main Content -->
+    <main id="main-content" class="px-4 -mt-16 relative z-10 pb-24">
+      <!-- Badge and Title Section -->
+      <section id="title-section" class="mb-6">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1.5 bg-dark-surface/80 backdrop-blur-md border border-dark-border rounded-full mb-4">
+          <div
+            class="w-5 h-5 rounded bg-dark-elevated flex items-center justify-center">
+            <i class="fa-solid fa-sparkles text-[10px] text-yellow-400"></i>
+          </div><span class="text-xs text-gray-300 font-medium">AI Feature
+            Update</span><span class="text-xs text-gray-500">•</span><span
+            class="text-xs text-gray-400">1 week ago</span>
+        </div>
+        <h1 class="text-3xl font-bold text-white mb-3 leading-tight">AI-Powered
+          Effects</h1>
+        <p class="text-base text-gray-400 leading-relaxed">Harness the power of
+          artificial intelligence to create stunning visual effects with
+          unprecedented speed and precision.</p>
+      </section><!-- Stats Section -->
+      <section id="stats-section" class="mb-6">
+        <div class="grid grid-cols-3 gap-3">
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 text-center">
+            <div class="text-2xl font-bold text-white mb-1">85%</div>
+            <div class="text-xs text-gray-400">Faster</div>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 text-center">
+            <div class="text-2xl font-bold text-brand-purple mb-1">12+</div>
+            <div class="text-xs text-gray-400">AI Models</div>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 text-center">
+            <div class="text-2xl font-bold text-brand-green mb-1">4.9</div>
+            <div class="text-xs text-gray-400">Rating</div>
+          </div>
+        </div>
+      </section><!-- Overview Section -->
+      <section id="overview-section" class="mb-6">
+        <h2 class="text-xl font-bold text-white mb-4">Overview</h2>
+        <div class="bg-dark-surface border border-dark-border rounded-2xl p-5">
+          <p class="text-sm text-gray-300 leading-relaxed mb-4">
+            Our latest AI-powered effects engine revolutionizes the way you
+            create visual effects. By leveraging advanced machine learning
+            algorithms, you can now achieve professional-grade results in a
+            fraction of the time.
+          </p>
+          <p class="text-sm text-gray-300 leading-relaxed mb-4">
+            The system intelligently analyzes your footage and suggests optimal
+            effect parameters, automatically adjusts for lighting conditions,
+            and even predicts the most visually appealing outcomes based on
+            millions of data points.
+          </p>
+          <p class="text-sm text-gray-300 leading-relaxed">
+            Whether you're working on motion graphics, color grading, or complex
+            compositing tasks, AI-powered effects adapt to your creative vision
+            while handling the technical complexity behind the scenes.
+          </p>
+        </div>
+      </section><!-- Key Features Section -->
+      <section id="features-section" class="mb-6">
+        <h2 class="text-xl font-bold text-white mb-4">Key Features</h2>
+        <div class="space-y-3">
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-brand-purple/10 border border-brand-purple/20 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-brain text-xl text-brand-purple"></i></div>
+            <div>
+              <h3 class="text-sm font-semibold text-white mb-1">Smart Effect
+                Suggestions</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">AI analyzes your
+                content and recommends the most suitable effects for your
+                project.</p>
+            </div>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center flex-shrink-0">
+              <i
+                class="fa-solid fa-wand-magic-sparkles text-xl text-blue-400"></i>
+            </div>
+            <div>
+              <h3 class="text-sm font-semibold text-white mb-1">Auto-Enhancement
+              </h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Automatically
+                optimize colors, contrast, and lighting with one-click
+                enhancement.</p>
+            </div>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-green-500/10 border border-green-500/20 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-bolt text-xl text-brand-green"></i></div>
+            <div>
+              <h3 class="text-sm font-semibold text-white mb-1">Real-Time
+                Processing</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Experience
+                instant previews with GPU-accelerated AI processing.</p>
+            </div>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-layer-group text-xl text-yellow-400"></i>
+            </div>
+            <div>
+              <h3 class="text-sm font-semibold text-white mb-1">Intelligent
+                Masking</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">AI-powered object
+                detection creates precise masks automatically.</p>
+            </div>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-palette text-xl text-pink-400"></i></div>
+            <div>
+              <h3 class="text-sm font-semibold text-white mb-1">Style Transfer
+              </h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Apply artistic
+                styles from reference images using neural networks.</p>
+            </div>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-chart-line text-xl text-orange-400"></i>
+            </div>
+            <div>
+              <h3 class="text-sm font-semibold text-white mb-1">Predictive
+                Analytics</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Get insights on
+                render times and resource usage before processing.</p>
+            </div>
+          </div>
+        </div>
+      </section><!-- How It Works Section -->
+      <section id="how-it-works-section" class="mb-6">
+        <h2 class="text-xl font-bold text-white mb-4">How It Works</h2>
+        <div class="space-y-4">
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <div
+                class="w-10 h-10 rounded-full bg-brand-gradient flex items-center justify-center text-white font-bold text-sm">
+                1
+              </div>
+            </div>
+            <div class="pt-1">
+              <h3 class="text-sm font-semibold text-white mb-1">Import Your
+                Footage</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Upload your video
+                or image files to the VFX Suite workspace.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <div
+                class="w-10 h-10 rounded-full bg-brand-gradient flex items-center justify-center text-white font-bold text-sm">
+                2
+              </div>
+            </div>
+            <div class="pt-1">
+              <h3 class="text-sm font-semibold text-white mb-1">AI Analysis</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">The AI engine
+                automatically analyzes your content and identifies key elements.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <div
+                class="w-10 h-10 rounded-full bg-brand-gradient flex items-center justify-center text-white font-bold text-sm">
+                3
+              </div>
+            </div>
+            <div class="pt-1">
+              <h3 class="text-sm font-semibold text-white mb-1">Select AI
+                Effects</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Choose from
+                suggested effects or browse the complete AI-powered catalog.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="flex-shrink-0">
+              <div
+                class="w-10 h-10 rounded-full bg-brand-gradient flex items-center justify-center text-white font-bold text-sm">
+                4
+              </div>
+            </div>
+            <div class="pt-1">
+              <h3 class="text-sm font-semibold text-white mb-1">Fine-Tune &amp;
+                Export</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Adjust parameters
+                with real-time preview and export your masterpiece.</p>
+            </div>
+          </div>
+        </div>
+      </section><!-- System Requirements -->
+      <section id="requirements-section" class="mb-6">
+        <h2 class="text-xl font-bold text-white mb-4">System Requirements</h2>
+        <div class="bg-dark-surface border border-dark-border rounded-2xl p-5">
+          <div class="space-y-4">
+            <div>
+              <h3
+                class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">
+                Minimum</h3>
+              <ul class="space-y-2 text-sm text-gray-300">
+                <li class="flex items-start gap-2"><i
+                    class="fa-solid fa-check text-brand-green text-xs mt-1"></i><span>8GB
+                    RAM</span></li>
+                <li class="flex items-start gap-2"><i
+                    class="fa-solid fa-check text-brand-green text-xs mt-1"></i><span>NVIDIA
+                    GTX 1060 or AMD equivalent</span></li>
+                <li class="flex items-start gap-2"><i
+                    class="fa-solid fa-check text-brand-green text-xs mt-1"></i><span>4GB
+                    VRAM</span></li>
+              </ul>
+            </div>
+            <div class="border-t border-dark-border pt-4">
+              <h3
+                class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">
+                Recommended</h3>
+              <ul class="space-y-2 text-sm text-gray-300">
+                <li class="flex items-start gap-2"><i
+                    class="fa-solid fa-star text-brand-purple text-xs mt-1"></i><span>16GB+
+                    RAM</span></li>
+                <li class="flex items-start gap-2"><i
+                    class="fa-solid fa-star text-brand-purple text-xs mt-1"></i><span>NVIDIA
+                    RTX 3060 or higher</span></li>
+                <li class="flex items-start gap-2"><i
+                    class="fa-solid fa-star text-brand-purple text-xs mt-1"></i><span>8GB+
+                    VRAM for 4K processing</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section><!-- Video Tutorial Section -->
+      <section id="video-tutorial-section" class="mb-6">
+        <h2 class="text-xl font-bold text-white mb-4">Video Tutorial</h2>
+        <div
+          class="bg-dark-surface border border-dark-border rounded-2xl overflow-hidden">
+          <div
+            class="h-48 relative bg-gradient-to-br from-dark-elevated to-dark flex items-center justify-center">
+            <div
+              class="w-16 h-16 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center border border-white/20">
+              <i class="fa-solid fa-play text-white text-xl ml-1"></i></div>
+            <div
+              class="absolute bottom-3 right-3 bg-black/70 px-2 py-1 rounded text-xs text-white font-medium">
+              18:24
+            </div>
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-semibold text-white mb-1">Getting Started
+              with AI Effects</h3>
+            <p class="text-xs text-gray-400 mb-3">Learn the basics in under 20
+              minutes</p>
+            <div class="flex items-center gap-3 text-xs text-gray-500"><span><i
+                  class="fa-regular fa-eye mr-1"></i>24.8K
+                views</span><span>•</span><span>5 days ago</span></div>
+          </div>
+        </div>
+      </section><!-- Related Updates -->
+      <section id="related-section" class="mb-6">
+        <h2 class="text-xl font-bold text-white mb-4">Related Updates</h2>
+        <div class="space-y-3">
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-3">
+            <div
+              class="w-16 h-16 rounded-lg bg-dark-elevated flex-shrink-0 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&amp;w=2000&amp;auto=format&amp;fit=crop"
+                alt="Layer System" class="w-full h-full object-cover"></div>
+            <div class="flex-1 min-w-0">
+              <h3 class="text-sm font-semibold text-white mb-1 truncate">Smart
+                Layer System</h3>
+              <p class="text-xs text-gray-400 mb-2 line-clamp-2">Revolutionary
+                layer management with AI grouping.</p><span
+                class="text-[10px] text-gray-500">2 days ago</span>
+            </div><i
+              class="fa-solid fa-chevron-right text-gray-500 text-sm"></i>
+          </div>
+          <div
+            class="bg-dark-surface border border-dark-border rounded-xl p-4 flex gap-3">
+            <div
+              class="w-16 h-16 rounded-lg bg-dark-elevated flex-shrink-0 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&amp;w=2000&amp;auto=format&amp;fit=crop"
+                alt="Color Grading" class="w-full h-full object-cover"></div>
+            <div class="flex-1 min-w-0">
+              <h3 class="text-sm font-semibold text-white mb-1 truncate">
+                Advanced Color Grading</h3>
+              <p class="text-xs text-gray-400 mb-2 line-clamp-2">Professional
+                color tools for cinematic looks.</p><span
+                class="text-[10px] text-gray-500">4 days ago</span>
+            </div><i
+              class="fa-solid fa-chevron-right text-gray-500 text-sm"></i>
+          </div>
+        </div>
+      </section><!-- CTA Button -->
+      <section id="cta-section" class="mb-8"></section>
+    </main><!-- Bottom Navigation -->
+    <footer id="footer"
+      class="fixed bottom-0 left-0 right-0 bg-dark-surface/95 backdrop-blur-md border-t border-dark-border z-50 pb-safe">
+      <nav class="flex items-center justify-around py-3 px-2"><button
+          class="flex flex-col items-center gap-1.5 py-1 px-4 text-gray-400 hover:text-white transition-colors"><i
+            class="fa-solid fa-graduation-cap text-xl"></i><span
+            class="text-[10px] font-medium">Tutorials</span></button><button
+          class="flex flex-col items-center gap-1.5 py-1 px-4 text-brand-purple"><i
+            class="fa-solid fa-compass text-xl"></i><span
+            class="text-[10px] font-medium">Discover</span></button><button
+          class="flex flex-col items-center gap-1.5 py-1 px-4 text-gray-400 hover:text-white transition-colors"><i
+            class="fa-solid fa-gear text-xl"></i><span
+            class="text-[10px] font-medium">Settings</span></button></nav>
+    </footer>
+  </body>
+
+</html>
